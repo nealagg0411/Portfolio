@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Pothole Detection System | Neal Aggarwal</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Use Inter font -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fb; /* Light background for sections to stand out */
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Top Navigation Bar -->
+    <header class="bg-white shadow-sm sticky top-0 z-10">
+        <div class="max-w-4xl mx-auto px-4 py-3 flex justify-between items-center text-sm font-medium">
+            <a href="#" class="text-lg font-extrabold text-blue-600 hover:text-blue-700 transition duration-300">
+                Neal Aggarwal
+            </a>
+            <div class="space-x-4 hidden sm:flex">
+                <a href="#problem" class="text-gray-600 hover:text-blue-600">Problem</a>
+                <a href="#solution" class="text-gray-600 hover:text-blue-600">Solution</a>
+                <a href="#artifacts" class="text-gray-600 hover:text-blue-600">Artifacts</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero/Title Banner Section (Mimicking Google Sites Header Image) -->
+    <section class="bg-blue-600 text-white py-20 sm:py-32">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h1 class="text-4xl sm:text-5xl font-extrabold mb-3">
+                The Pothole Detection System
+            </h1>
+            <h2 class="text-xl font-medium opacity-90">
+                PLTW Capstone: Reducing Infrastructure Damage on Roads
+            </h2>
+            <p class="mt-6 max-w-2xl mx-auto text-blue-100 italic">
+                Automating the process of identifying and reporting road defects using an AI-powered camera system.
+            </p>
+        </div>
+    </section>
+
+    <!-- Main Content Area: Centered and Narrow -->
+    <main class="max-w-4xl mx-auto px-4 sm:px-6 py-12 md:py-16 space-y-12 md:space-y-16">
+
+        <!-- 1. Problem Statement -->
+        <section id="problem">
+            <h3 class="text-3xl font-bold text-gray-900 mb-6 border-b-2 border-blue-600 pb-2">1. The Problem Justification</h3>
+
+            <!-- Sub-Section 1.1: The Impact -->
+            <div class="bg-white p-6 sm:p-8 rounded-xl shadow-lg mb-8">
+                <h4 class="text-2xl font-semibold text-gray-800 mb-4">1.1 The Economic and Safety Impact</h4>
+                <p class="text-lg text-gray-700 mb-4">
+                    Potholes are more than just a nuisance; they are a severe financial burden and safety hazard. Current reporting systems—relying on manual submissions via phone calls or apps like Waze—are **slow, inconsistent, and often imprecise**. This leads to long repair delays, escalating the severity of road deterioration.
+                </p>
+                <div class="bg-red-50 p-4 rounded-lg text-red-800 font-medium border border-red-200">
+                    <p class="text-sm">
+                        <span class="font-bold text-red-700">Key Statistic:</span> Americans incurred costs of over <span class="text-xl font-extrabold">$26.5 billion</span> in vehicle damage in 2021 due to potholes.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Sub-Section 1.2: The Mechanism: How Potholes Form -->
+            <div class="bg-white p-6 sm:p-8 rounded-xl shadow-lg">
+                <h4 class="text-2xl font-semibold text-gray-800 mb-4">1.2 The Mechanism: The Freeze-Thaw Cycle</h4>
+                <p class="text-gray-700 mb-4">
+                    Potholes are fundamentally caused by the **freeze-thaw cycle**, compounded by traffic stress:
+                </p>
+                <ol class="list-decimal list-inside ml-4 space-y-2 text-gray-700">
+                    <li>Traffic causes tiny **cracks** in the road pavement.</li>
+                    <li>Water leaks through these cracks into the sub-base and **freezes**.</li>
+                    <li>When water turns to ice, it **expands by about 9%**, creating immense pressure that pushes and stresses the pavement material.</li>
+                    <li>The ice thaws, leaving a **void** beneath the pavement layer.</li>
+                    <li>The weight of passing vehicles causes the weakened pavement above the void to collapse, forming the characteristic **pothole**.</li>
+                </ol>
+                <div class="mt-6 text-center">
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Solution Statement -->
+        <section id="solution">
+            <h3 class="text-3xl font-bold text-gray-900 mb-6 border-b-2 border-blue-600 pb-2">2. The Solution: Automated Detection</h3>
+
+            <div class="bg-white p-6 sm:p-8 rounded-xl shadow-lg">
+                <h4 class="text-2xl font-semibold text-gray-800 mb-4">System Overview and Advantages</h4>
+                <p class="text-lg text-gray-700 mb-4">
+                    Our solution is an **AI-powered, camera-based system** that can be attached to any vehicle. It automates the detection and reporting loop, creating a reliable, real-time dataset for maintenance teams.
+                </p>
+                
+                <div class="grid md:grid-cols-2 gap-6 mt-6">
+                    <div>
+                        <h5 class="font-bold text-blue-600 mb-2">Key Functions</h5>
+                        <ul class="list-disc list-outside ml-5 space-y-2 text-gray-700 text-sm">
+                            <li>**Real-time Detection:** Automatically identifies potholes and other road defects as the vehicle travels.</li>
+                            <li>**Geotagged Reporting:** Captures the precise location, image data, and size estimate.</li>
+                            <li>**Warning System:** Can provide immediate feedback or warning to drivers.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5 class="font-bold text-blue-600 mb-2">Design Advantages</h5>
+                        <ul class="list-disc list-outside ml-5 space-y-2 text-gray-700 text-sm">
+                            <li>**Efficiency:** Drastically reduces the time maintenance crews spend locating defects.</li>
+                            <li>**Accuracy:** Uses image data for more reliable identification than manual reporting.</li>
+                            <li>**Coverage:** Ensures even reporting across all roads, regardless of traffic volume.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Key Research & Design Decisions -->
+        <section id="research">
+            <h3 class="text-3xl font-bold text-gray-900 mb-6 border-b-2 border-blue-600 pb-2">3. Research & Decision Matrix</h3>
+            <div class="bg-white p-6 sm:p-8 rounded-xl shadow-lg">
+                <p class="text-lg text-gray-700 mb-4">
+                    The project was selected based on a **Decision Matrix** comparing six different capstone ideas. Pothole Detection achieved the highest weighted score, primarily due to the high severity and depth of the problem and the solution's scalability.
+                </p>
+
+                <div class="mt-6 overflow-x-auto">
+                    <h4 class="text-xl font-semibold text-gray-800 mb-2">Decision Matrix Results Summary</h4>
+                    <table class="min-w-full divide-y divide-gray-200 rounded-lg overflow-hidden border border-gray-200">
+                        <thead class="bg-blue-50">
+                            <tr>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-blue-700 uppercase tracking-wider">Criterion (Weight)</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-blue-700 uppercase tracking-wider">Pothole Detection Score (Out of 5)</th>
+                            </tr>
+                        </thead>
+                        <tbody class="bg-white divide-y divide-gray-100">
+                            <tr><td class="px-6 py-3 whitespace-nowrap text-sm font-medium text-gray-900">Ease of Build (1)</td><td class="px-6 py-3 whitespace-nowrap text-sm text-gray-600">4</td></tr>
+                            <tr><td class="px-6 py-3 whitespace-nowrap text-sm font-medium text-gray-900">Materials Cost (3)</td><td class="px-6 py-3 whitespace-nowrap text-sm text-gray-600">4</td></tr>
+                            <tr><td class="px-6 py-3 whitespace-nowrap text-sm font-medium text-gray-900">Scalability (3)</td><td class="px-6 py-3 whitespace-nowrap text-sm text-gray-600">4</td></tr>
+                            <tr><td class="px-6 py-3 whitespace-nowrap text-sm font-medium text-gray-900">Depth of Problem (4)</td><td class="px-6 py-3 whitespace-nowrap text-sm text-gray-600">4</td></tr>
+                            <tr><td class="px-6 py-3 whitespace-nowrap text-sm font-medium text-gray-900">Knowledge Required (2)</td><td class="px-6 py-3 whitespace-nowrap text-sm text-gray-600">2</td></tr>
+                        </tbody>
+                        <tfoot>
+                            <tr class="bg-blue-100/70">
+                                <td class="px-6 py-4 whitespace-nowrap text-base font-bold text-blue-900">Final Weighted Score</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-base font-extrabold text-blue-900">48 (Highest)</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Project Artifacts -->
+        <section id="artifacts">
+            <h3 class="text-3xl font-bold text-gray-900 mb-6 border-b-2 border-blue-600 pb-2">4. Project Artifacts & Documentation</h3>
+            <div class="grid sm:grid-cols-3 gap-6">
+                <!-- Artifact Card 1: Research Paper -->
+                <div class="bg-white p-5 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                    <h4 class="text-lg font-semibold text-blue-600 mb-2">IJAS 2022 Research Paper</h4>
+                    <p class="text-gray-600 text-xs mb-4">Detailed investigation into the problem, solution statement, performance criteria, and constraints.</p>
+                    <a href="PLACEHOLDER_LINK_RESEARCH_PAPER" class="text-xs font-medium text-blue-500 hover:text-blue-700 flex items-center">
+                        View Document &rarr;
+                    </a>
+                </div>
+                <!-- Artifact Card 2: Presentation -->
+                <div class="bg-white p-5 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                    <h4 class="text-lg font-semibold text-blue-600 mb-2">Final Project Presentation</h4>
+                    <p class="text-gray-600 text-xs mb-4">Slides covering the team, problem, solution, expert interviews, and survey data.</p>
+                    <a href="PLACEHOLDER_LINK_PRESENTATION" class="text-xs font-medium text-blue-500 hover:text-blue-700 flex items-center">
+                        View Presentation &rarr;
+                    </a>
+                </div>
+                <!-- Artifact Card 3: Engineering Notebook -->
+                <div class="bg-white p-5 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                    <h4 class="text-lg font-semibold text-blue-600 mb-2">Engineering Notebook</h4>
+                    <p class="text-gray-600 text-xs mb-4">Documentation of design iterations, market research, and problem justification.</p>
+                    <a href="PLACEHOLDER_LINK_NOTEBOOK" class="text-xs font-medium text-blue-500 hover:text-blue-700 flex items-center">
+                        View Notebook &rarr;
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Team & Contact -->
+        <section id="team">
+            <h3 class="text-3xl font-bold text-gray-900 mb-6 border-b-2 border-blue-600 pb-2">5. Team Contributors</h3>
+            <div class="bg-white p-6 sm:p-8 rounded-xl shadow-lg">
+                <h4 class="text-xl font-semibold text-gray-800 mb-4">The Defenestrators</h4>
+                <div class="flex flex-wrap gap-3">
+                    <span class="bg-blue-200 text-blue-900 font-medium text-sm py-2 px-4 rounded-full">Neal Aggarwal (Primary)</span>
+                    <span class="bg-gray-100 text-gray-700 font-medium text-sm py-2 px-4 rounded-full">Om Patel</span>
+                    <span class="bg-gray-100 text-gray-700 font-medium text-sm py-2 px-4 rounded-full">Max Mayer</span>
+                    <span class="bg-gray-100 text-gray-700 font-medium text-sm py-2 px-4 rounded-full">Arav Goswami</span>
+                    <span class="bg-gray-100 text-gray-700 font-medium text-sm py-2 px-4 rounded-full">Samantha Narchetty</span>
+                    <span class="bg-gray-100 text-gray-700 font-medium text-sm py-2 px-4 rounded-full">Hamsika Thumu</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white mt-16">
+        <div class="max-w-4xl mx-auto px-4 py-8 text-center">
+            <p class="text-sm text-gray-400">&copy; 2025 Neal Aggarwal & The Defenestrators. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
